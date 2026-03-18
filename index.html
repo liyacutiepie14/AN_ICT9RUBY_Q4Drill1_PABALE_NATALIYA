@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Drill 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+    .header {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 24px;
+        color: #1A3263;
+        text-shadow: 2px 2px #0000005a;
+    }
+    body {
+        background-color: #EFD2B0;
+        display: flex;
+        flex-direction: column;
+        align-items: left;
+        justify-content: center;
+        height: 100vh;
+    }
+    div {
+        background-color: #FFC570;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 4px 5px 8px #0000005a;
+        border-color: #1A3263;
+        border-width: 2px;
+        border-radius: 10px;
+        border-style: solid;
+    }
+    button {
+        background-color: #1A3263;
+        color: #EFD2B0;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        font: 'Bebas Neue', sans-serif;
+        box-shadow: 2px 3px 5px #0000005a;
+    }
+</style>
+</head>
+<body>
+<header class="header" style="display: flex; align-items: flext-start; gap: 20px">
+    <h1 style="margin: 0;">Electricity Consumption Classifier</h1>
+</header>
+<div>
+    <input type="number" id="electricity1" placeholder="Input Electricity Consumption in kWh"><br><br>
+    <button onclick="compute()">Compute Electricity Consumption</button>
+</div>
+</body>
+<script>
+    function compute() {
+      let consumption1 = parseFloat(document.getElementById("electricity1").value);
+    
+     if (consumption1 >=500) {
+        window.alert("Electricity Consumption is " + consumption1 + "You are a very heavy electricity user");
+        } else if (consumption1 >= 301) {
+        window.alert("Electricity Consumption is " + consumption1 + "You are a heavy electricity user");
+        } else if (consumption1 >= 201) {
+        window.alert("Electricity Consumption is " + consumption1 + "You are a moderate electricity user");
+        } else if (consumption1 >= 101) {
+        window.alert("Electricity Consumption is " + consumption1 + "You are a low electricity user");
+        } else if (consumption1 >= 0) {
+        window.alert("Electricity Consumption is " + consumption1 + "You are a very low electricity user");
+        } else {
+        window.alert("Invalid input. Please enter a valid electricity consumption value.");
+        }
+
+    }
+</script>
